@@ -1,0 +1,16 @@
+node_modules/
+.env
+*.log
+.DS_Store
+*.backup*
+*.old
+package-lock.json
+
+# Config files with secrets
+backend/config/database.js
+backend/config/oauth.js
+
+# Test files
+test-*.js
+verify-*.js
+check-*.js
